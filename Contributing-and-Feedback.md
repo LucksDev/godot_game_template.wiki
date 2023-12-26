@@ -10,7 +10,7 @@ add you to a private channel with other contributors and I.
 ___
 - This step is not necessary, but if you would like to make sure that your
 proposed changes fall under the goals of this project, you may contact me
-on Discord (see [README](#readme.md)).
+on Discord (see [README](https://github.com/LucksDev/godot_game_template/blob/main/README.md)).
 
 ### Prepare Local Repo
 
