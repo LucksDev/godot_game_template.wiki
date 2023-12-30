@@ -5,6 +5,17 @@ talk with other project contributors, please contact me on Discord and I will
 add you to a private channel with other contributors and I.
 
 
+### ==Guidelines for Proposed Contributions==
+___
+- Changes/Additions should contribute to the projects goal of being **accessible**, **modular**,
+and **well-documented**.
+- The functionality of the change is important but it is more important that a user
+can **learn from**, **understand**, and **customize** all additions to the project.
+- Make sure the contribution follows
+[best practices](https://github.com/LucksDev/godot_game_template/blob/main/_docs/best_practices.md)
+for this project. That means that it should adhere to the **file structure**, use **static typing**, and
+**explicit return types**.
+
 ### Contact Me
 
 ___
